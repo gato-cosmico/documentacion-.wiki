@@ -1,8 +1,6 @@
 
 # Gitbook
 
----
-
 ## ¿Que es?
 -Plataforma que sirve para para escribir y alojar documentación 
 -nació en 2014
