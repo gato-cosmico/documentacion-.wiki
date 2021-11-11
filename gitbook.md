@@ -2,13 +2,6 @@
 # Gitbook
 
 ---
-Fecha: 2021-10-27 
-Fuente: [Jonathan Rugama](https://www.youtube.com/watch?v=c_RpxqHzMVQ&t=223s)
-Duracion:  00:00:00 minutos
-Tema: 
-Autor: 
-Status:  ""#leido""  ""#noleido""
-___
 
 ## ¿Que es?
 -Plataforma que sirve para para escribir y alojar documentación 
@@ -36,10 +29,10 @@ se puede registrar en la plataforma de tres maneras:
 -hints   son cápsulas informativas de advertencia 
 -page links  son link con aspecto más formal (a nivel interno del mismo documento)
 -tabs   contenido en etiquetas
--ecuacion matematicas  (funciona con latex) 
+-ecuación matemáticas  (funciona con latex) 
 -se pueden añadir documentos 
 -todos los cambios que se hagan se deben guardar 
 -cuando esté lista para publicar las actualizaciones para otros se le da merge
 
 ---
-Tags:  [[git, gitbook, documentacion]]
+Tags:  [[git, gitbook, documentación]]
